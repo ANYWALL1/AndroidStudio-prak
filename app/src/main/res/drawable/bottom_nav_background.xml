@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Тот же красный цвет, что и у карточек -->
+    <solid android:color="@color/item_red" />
+
+    <!-- Закругляем ТОЛЬКО верхние углы -->
+    <corners
+        android:topLeftRadius="20dp"
+        android:topRightRadius="20dp" />
+</shape>
